@@ -1,0 +1,406 @@
+body {
+  color: #484848;
+  background-color: #ffffff;
+  overflow-x: hidden;
+  font-family: "Poppins", sans-serif;
+}
+/* Navbar */
+.navbar-brand {
+  color: #484848;
+  font-weight: 400;
+  font-size: 52px;
+  line-height: 100%;
+}
+
+.nav-link {
+  color: #484848;
+  font-weight: 400;
+  font-size: 16px;
+  margin: 0 15px;
+}
+.nav-link:hover{
+    background-color: #000000;
+    color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0px 20px 35px 0px #00000026;
+}
+
+.btn-black {
+  background-color: #000000;
+  color: #ffffff;
+  border-radius: 10px;
+  padding: 12px 32px;
+  font-size: 16px;
+  font-weight: 400;
+  text-decoration: none;
+  display: inline-block;
+  box-shadow: 0px 20px 35px 0px #00000026;
+}
+/*^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^*/
+/* Hero Section 2  */
+.hero-section {
+  position: relative;
+}
+/*زراير الجنب*/
+.section-floating-btns {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.floating-btn {
+  width: 56px;
+  height: 56px;
+  border-radius: 50%;
+  background: #fff;
+  border: 1px solid #000000;
+  font-size: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0px 20px 35px 0px #00000026;
+  color: #000000;
+  text-decoration: none;
+}
+.floating-btn:hover {
+  background-color: #000;
+  color: #fff;
+}
+/*الصور*/
+/*الديف الرمادي الكبيرة*/
+.hero-img-container {
+  width: 100%;
+  height: 100%;
+  background-color: #e0e0e0;
+  border-radius: 10px;
+  display: flex;               /*عشان اخلي الصورة فالنص*/
+  align-items: end;           /*عمودى بيبدا من تحت*/
+  justify-content: center;   /*افقي فالنص*/
+  overflow: hidden;         /* عشان لو الصورة خرجت بره تتقص */
+}
+.hero-img {
+  max-width: 80%;           /* حطيت % عشان تاخد من حجم الرمادي كله*/
+  max-height: 80%;
+  object-fit: contain;     /*كونتين عشان الصورة متتمطش وتبوظ*/
+}
+
+/*^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^*/
+/* Deals Of The Month Section 4  */
+
+.timer-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+.timer-box {
+  min-width: 60px;
+  height: 65px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.timer-box .num {
+  font-size: 32px;
+  color: #484848;
+}
+.timer-item .label {
+  font-size: 18px;
+  color: #484848;
+}
+/*^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^*/
+/*New Arrivals Section 5*/
+/*الخمس زراير*/
+.filter-tabs {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+.filter-btn {
+  background-color: #fafafa;
+  border: none;
+  padding: 10px 22px;
+  border-radius: 10px;
+  font-size: 16px;
+  color: #8a8a8a;
+}
+.filter-btn:hover,
+.filter-btn.active {
+  background-color: #000;
+  color: #fafafa;
+  box-shadow: 0px 20px 35px 0px #00000026;
+}
+
+/*الكارت الواحد*/
+.arrival-card {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0px 40px 90px 0px #0000000f;
+}
+/*تنسيق الصوره جوا الكارت*/
+.arrival-img-wrapper {
+  width: 100%;
+  height: 280px;
+  border-radius: 10px;
+  overflow: hidden;
+  margin-bottom: 17px;
+}
+/*تنسيق الصوره نفسها*/
+.arrival-img-wrapper img {
+  width: 100%;
+  height: 100%;
+}
+
+.item-title {
+  font-size: 20px;
+  color: #484848;
+  margin-bottom: 1px;
+}
+
+.item-brand {
+  font-size: 12px;
+  color: #8a8a8a;
+  margin-bottom: 12px;
+}
+
+.stars {
+  color: #fca120;
+  font-size: 14px;
+}
+
+.reviews-text {
+  font-size: 12px;
+  color: #484848;
+}
+.item-price {
+  font-size: 24px;
+  font-weight: 500;
+  letter-spacing: -1px;
+  line-height: 20px;
+  color: #484848;
+}
+.stock-tag {
+  font-size: 12px;
+  font-weight: 400;
+  color: #ff4646;
+}
+
+/*^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^*/
+/*Peaky Blinders section 6*/
+/*الجزء اليمين */
+.skew-bg {
+  background-color: #dadada;
+  clip-path: polygon(15% 0, 100% 0, 100% 100%, 0% 100%);
+  margin-left: -10%; /*عشان ادخل الديفين فبعض*/
+  min-height: 500px;
+  display: flex;
+  align-items: center;
+}
+
+/*ديف مربع الكلام*/
+.right-content-card {
+  padding-left: 190px;   /* المسافة اللي بتبعد الكلام عن الخط المايل */
+  padding-right: 50px;
+  width: 100%;
+}
+
+/*للموبايل*/
+@media (max-width: 991px) {
+  .skew-bg {
+    clip-path: none;
+    margin-left: 0;
+  }
+  .right-content-card {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+}
+
+/*عشان اربط الخط بالدايرة*/
+.pointer-item {
+  position: absolute;
+  display: flex;
+  align-items: center;
+  z-index: 10;
+}
+
+.pointer-dot {
+  width: 21px;
+  height: 21px;
+  object-fit: contain;
+  position: relative;
+  z-index: 2;
+}
+
+.pointer-line {
+  width: 90px;         /*دا طول الخط*/
+  height: 19.8px;
+  object-fit: contain;
+  margin-left: -10px; /*عشان امكس الخط مع الدايرة*/
+}
+
+.pointer-box {
+  background-color: #ffffff69;
+  backdrop-filter: blur(12px);
+  border: 1px solid #000000;
+  padding: 8px 16px;
+  font-size: 16px;
+  color: #000000;
+  margin-left: -2px;
+  white-space: nowrap;   /*عشان لما استخدم الموبايل*/
+}
+/*^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^*/
+/*Follow Us On Instagram Section 7*/
+.insta-grid {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  width: 100%;
+}
+.insta-col {
+  flex: 1; /*عشان العرض يبقي قد بعضه*/
+}
+.insta-col img {
+  width: 100%;
+  object-fit: cover;
+  display: block;
+}
+.insta-h-short {
+  height: 308px;
+}
+.insta-h-tall {
+  height: 380px;
+}
+
+/*^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^*/
+/*This Is What Our Customers Say section 8*/
+
+/*السيكشن كله*/
+.testimonial-section {
+    background-color: #FAFAFA;
+}
+/*الكونتينر الكبير*/
+.testimonial-slider {
+    background-color: #ffffff;
+    border: 1px solid rgba(0, 0, 0, 0.08); 
+    border-radius: 10px;                   
+    box-shadow: 0px 20px 60px 0px #2E213D14;
+    position: relative;
+    padding: 20px;
+    margin-bottom: 50px;
+}
+/*بادينج مختلف للموبايل*/
+@media (min-width: 768px) {
+    .testimonial-slider {
+        padding: 40px 50px; 
+    }
+}
+/* الصورة*/
+.image-section {
+    border-radius: 10px;        
+    padding: 0;                 
+    display: flex;            
+    justify-content: center;
+    align-items: center;
+}
+
+/* الصورة نفسها */
+.testimonial-img {
+    max-width: 270px;    
+    width: 100%;       
+    height: 270px;              
+    object-fit: cover;          /* بيحافظ على أبعاد الصورة من غير ما تتماط */  
+    margin: 0 auto;      
+}
+
+.quote-text {
+    font-size: 16px;
+    color: #484848 ;
+    line-height: 1.6;    
+}
+
+.author-name {
+    font-family: 'Volkhov'; 
+    font-weight: 400;
+    font-size: 32px;           
+    color: #484848;
+}
+
+.author-title {
+    font-size: 16px;
+    color: #484848;
+}
+
+.stars  {
+    font-size: 18px;
+}
+/*الاسهم*/
+.custom-control-btn {
+  width: 45px;
+  height: 45px;
+  border-radius: 50%;
+  background-color: #ffffff;
+  border: 1px solid #e0e0e0;
+  color: #484848;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.2rem;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+  cursor: pointer;
+}
+
+.custom-control-btn:hover {
+  background-color: #000000;
+  color: #ffffff;
+}
+
+/*^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^*/
+/*Newsletter Integrated Section 9 */
+.newsletter-integrated-section {
+  background-color: #ffffff;
+  overflow: hidden;
+  position: relative;
+}
+.model-side-img {
+  max-height: auto;
+  max-width: 100%;
+  display: block;
+}
+
+.integrated-title {
+  font-family: 'Volkhov';
+  font-size: 46px;
+  color: #484848;
+  font-weight: 400;
+}
+.integrated-desc {
+  font-size: 16px;
+  font-weight: 400;
+  color: #8a8a8a;
+  line-height: 26px;
+  max-width: 631px;
+}
+
+.integrated-form {
+  max-width: 570px;
+  margin: 0 auto;
+}
+
+.integrated-input {
+  height: 55px;
+  background-color: #ffffff;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.05);   /*دمجت كل الشادوز اللي فالديزاين*/
+  padding-left: 20px;
+  font-size: 22px;
+  color: #8A8A8A;
+  
+}
+
+
+

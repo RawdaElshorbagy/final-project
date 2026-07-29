@@ -1,0 +1,848 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Training Project</title>
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+      integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+      crossorigin="anonymous"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+
+<!--navbar-->
+<nav class="navbar navbar-expand-lg bg-white py-5">
+    <div class="container">   <!--كونتينر بس عشان يبقي فالنص-->
+        <a class="navbar-brand" href="#" style="font-family: 'Volkhov';">FASCO</a>
+        <div class="collapse  navbar-collapse  justify-content-end">
+            <!--كولابس بتخلي القايمه تنزل من الزرار فالجنب فشاشة الموبايل-->
+            <div class="navbar-nav align-items-center">
+                <a class="nav-link" href="#">Home</a>
+                <a class="btn btn-black" href="shop.html">Shop</a>
+                <a class="nav-link" href="#">New Arrivals</a>
+                <a class="nav-link" href="#">Packages</a>
+                <a class="nav-link" href="#">Sign in</a>
+                <a class="nav-link" href="#" >Sign up</a>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<!--%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%-->
+<!--Hero Section 2-->
+
+<section class="hero-section py-3 mt-2">
+    <div class="section-floating-btns ">
+        <a href="#" class="floating-btn"><i class="bi bi-cart-check-fill"></i></a>
+        <a href="#" class="floating-btn"><i class="bi bi-arrow-90deg-up"></i></a>
+    </div>
+
+    <div class="container">
+        <div class="row g-3 align-items-stretch">
+
+            <div class="col-lg-4 col-md-6">
+                <div class="hero-img-container">     <!-- الـ div ده هو اللي واخد الباك جراوند الرمادي -->
+                <img src="images/الشمال.png" alt="" class="hero-img ">
+                </div>
+            </div>
+
+            <!-- 1. الصورة اللي فوق -->
+            <div class="col-lg-4 col-md-12 d-flex flex-column justify-content-between align-items-center">
+                <img src="images/اللي فوق.png" alt="" class="w-100 rounded-3 mb-3" 
+                style=" background-color: #E0E0E0;">
+
+                <!-- الكلام-->
+                <div class="text-center my-auto py-2">
+                    <h2 
+                    style="font-size: 91px; letter-spacing: -4px; color: #484848; font-weight: 500;">ULTIMATE</h2>
+
+                    <div  
+                    style="font-size: 178px; font-weight: 500; line-height: 100%;letter-spacing: -5.5px;color:black;">SALE
+                    </div>
+
+                    <p class="text-muted  my-3" 
+                    style="letter-spacing: 4px; font-size: 20px; font-weight: 400;">
+                    NEW COLLECTION
+                    </p>
+
+                    <a href="#" class="btn btn-dark px-4 py-2 mt-2">SHOP NOW</a>
+                </div>
+
+                <!-- 3. الصورة اللي تحت -->
+                <img src="images/اللي تحت.png" class="w-100 rounded-3 mt-3" alt="" 
+                style="height: 150px;">
+
+            </div>
+            <!--الصورة اليمين-->
+            <div class="col-lg-4 col-md-6">
+                <div class="hero-img-container">  <!-- الـ div ده هو اللي واخد الباك جراوند الرمادي -->
+                <img src="images/اليمين.png" alt="" class="hero-img">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%-->
+<!--Brands Logos section 3-->
+<section class="py-5 my-2">
+    <div class="container">
+        <!-- هستخدم flex wrap عشان يبقوا جنب بعض-->
+        <div class="d-flex flex-wrap justify-content-between align-items-center">
+            
+            <!-- اللوجو الأول -->
+            <div>                                         <!--fluid عشان تبقي للموبايل-->
+                <img src="images/logo (4).png" alt="" class="img-fluid"  
+                style="max-height: 36px; ">
+            </div>
+
+            <!-- اللوجو الثاني -->
+            <div>
+                <img src="images/logo (1).png" alt="" class="img-fluid" 
+                style="max-height: 36px;">
+            </div>
+
+            <!-- اللوجو الثالث -->
+            <div>
+                <img src="images/logo (2).png" alt="" class="img-fluid" 
+                style="max-height: 36px; ">
+            </div>
+
+            <!-- اللوجو الرابع -->
+            <div>
+                <img src="images/logo (3).png" alt="" class="img-fluid"
+                style="max-height: 36px; ">
+            </div>
+
+            <!-- اللوجو الخامس -->
+            <div>
+                <img src="images/logo (4).png" alt="" class="img-fluid" 
+                style="max-height: 36px;">
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%-->
+<!-- Deals Of The Month Section 4 -->
+<section class="py-5" style="background-color: #FAFAFA">
+    <div class="container">
+        <div class="row g-4 align-items-center">
+            
+            <!--ديف الشمال-->
+            <div class="col-lg-4   d-flex  flex-column   justify-content-between">
+                <div>
+                    <h2 class="mb-3"
+                    style="font-size: 46px; color: #484848; font-family:'Volkhov';">Deals Of The Month</h2>
+                    <p class="text-muted mb-4" style="font-size: 16px;line-height: 26px;">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque duis ultrices sollicitudin aliquam sem. Scelerisque duis ultrices sollicitudin
+                    </p>
+                    <a href="#" class="btn btn-black mb-5 px-4 py-2">Buy Now</a> 
+                    <h5 class="mb-4" style="font-size: 28px;">Hurry, Before It’s Too Late!</h5>
+        
+                    <!--التاريخ-->
+                    <div class="d-flex  align-items-end  justify-content-between  pe-3">
+                    
+                        <div class="timer-container d-flex gap-3 text-center">
+                           
+                            <div class="timer-item">
+                                <div class="timer-box bg-white shadow-sm rounded-3 p-2 mb-1" >
+                                    <span class="num fw-bold fs-4">02</span>
+                                </div>
+                                <span class="label ">Days</span>
+                            </div>
+
+                            <div class="timer-item">
+                                <div class="timer-box bg-white shadow-sm rounded-3 p-2 mb-1" >
+                                    <span class="num fw-bold fs-4">06</span>
+                                </div>
+                                <span class="label">Hr</span>
+                            </div>
+
+                            <div class="timer-item">
+                                <div class="timer-box bg-white shadow-sm rounded-3 p-2 mb-1" >
+                                    <span class="num fw-bold fs-4">05</span>
+                                </div>
+                                <span class="label">Mins</span>
+                            </div>
+
+                            <div class="timer-item">
+                                <div class="timer-box bg-white shadow-sm rounded-3 p-2 mb-1" >
+                                    <span class="num fw-bold fs-4">30</span>
+                                </div>
+                                <span class="label">Sec</span>
+                            </div>
+                        </div>
+
+                        <!-- الاسهم-->
+                        <div class="slider-arrows d-flex gap-2">
+                            <button class="btn bg-white rounded-circle shadow-sm d-flex align-items-center justify-content-center p-0" 
+                            style="width: 45px; height: 45px; border: 1px solid #eee;" 
+                            type="button" 
+                            data-bs-target="#dealsCarousel" 
+                            data-bs-slide="prev">
+                            <i class="bi bi-chevron-left text-dark fs-5"></i>
+                            </button>
+
+                            <button class="btn bg-white rounded-circle shadow-sm d-flex align-items-center justify-content-center p-0" 
+                            style="width: 45px; height: 45px; border: 1px solid #eee;" 
+                            type="button" 
+                            data-bs-target="#dealsCarousel" 
+                            data-bs-slide="next">
+                            <i class="bi bi-chevron-right text-dark fs-5"></i>
+                            </button>
+                        </div>
+
+                    </div>
+                </div>
+            </div>
+
+            <!--ديف الصورة الثابته -->
+            <div class="col-lg-3">
+                <div class="main-fixed-image-wrapper position-relative rounded-3 overflow-hidden shadow-sm h-100"
+                    style="min-height: 480px;">      
+                    <img src="images/image.png" alt="" class="position-absolute  w-100 h-100 object-fit-cover">
+                </div>
+            </div>
+            
+            <!-- السلايدر -->
+            <div class="col-lg-5">
+                <div id="dealsCarousel" class="carousel slide h-100" data-bs-ride="carousel">
+                        <!--البوكس اللي هيشيل صور الاسلايدر-->
+                    <div class="carousel-inner h-100">
+                        <!-- الأولى -->
+                        <div class="carousel-item active h-100">
+                            <div class="slider-image-wrapper rounded-3 overflow-hidden shadow-sm bg-light h-100">
+                                <img src="images/image (1).png" class="w-100 h-100 object-fit-contain" alt="">
+                            </div>
+                        </div>
+
+                        <!--الثانية -->
+                        <div class="carousel-item h-100">
+                            <div class="slider-image-wrapper rounded-3 overflow-hidden shadow-sm bg-light h-100">
+                                <img src="images/image (1).png" class="w-100 h-100 object-fit-contain" alt="">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- النقط -->
+                    <div class="carousel-indicators position-relative mt-3 mb-0 justify-content-center gap-1">
+                        <button type="button" data-bs-target="#dealsCarousel" data-bs-slide-to="0" class="active rounded-circle bg-dark"
+                         style="width: 8px; height: 8px; border: none; padding: 0;" aria-current="true" aria-label="Slide 1"></button>
+                        <button type="button" data-bs-target="#dealsCarousel" data-bs-slide-to="1" class="rounded-circle bg-secondary" 
+                        style="width: 8px; height: 8px; border: none; padding: 0;" aria-label="Slide 2"></button>
+                    </div>
+                </div>
+            </div>
+        </div> 
+    </div>    
+</section>
+
+<!--%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%-->
+<!-- New Arrivals Section 5-->
+<section class="py-5 bg-white">
+
+    <div class="container">
+        <!--مربع الكلام-->
+        <div class="text-center mb-4">
+            <h2 class="display-6 mb-2" 
+            style="font-size: 46px;font-weight: 400;color: #484848;font-family:'Volkhov';">New Arrivals</h2>
+            <p class="text-muted mx-auto" style="font-size:16px;  max-width: 550px;">
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque duis ultrices sollicitudin aliquam sem. Scelerisque duis ultrices sollicitudin 
+            </p>
+        </div>
+        
+        <div class="filter-tabs mb-5">
+            <button class="filter-btn">Men's Fashion</button>
+            <button class="filter-btn active">Women's Fashion</button>
+            <button class="filter-btn">Women Accessories</button>
+            <button class="filter-btn">Men Accessories</button>
+            <button class="filter-btn">Discount Deals</button>
+        </div>
+
+        <!--ديف الكروت كلها-->
+        <div class="row g-4"> 
+            <!--first card-->
+            <div class="col-lg-4 col-md-6"> 
+                <div class="arrival-card">
+
+                    <div class="arrival-img-wrapper">
+                        <img src="images/Images.png" alt="1">
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-start mb-1">
+
+                        <div>
+                            <h5 class="item-title">Shiny Dress</h5>
+                            <div class="item-brand">Al Karam</div>
+                        </div>
+
+                        <div class="stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                    </div>
+
+                    <div class="reviews-text  mb-3">
+                        (4.1k) Customer Reviews
+                    </div>
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="item-price">$95.50</span>
+                        <span class="stock-tag">Almost Sold Out</span>
+                    </div>
+                </div>
+            </div>
+            <!--second card-->
+            <div class="col-lg-4 col-md-6"> 
+                <div class="arrival-card">
+
+                    <div class="arrival-img-wrapper">
+                        <img src="images/Images (1).png" alt="2">
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-start mb-1">
+
+                        <div>
+                            <h5 class="item-title">Long Dress</h5>
+                            <div class="item-brand">Al Karam</div>
+                        </div>
+
+                        <div class="stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="reviews-text  mb-3">
+                        (4.1k) Customer Reviews
+                    </div>            
+                    <div class="d-flex justify-content-between align-items-center">
+                        <span class="item-price">$95.50</span>
+                        <span class="stock-tag">Almost Sold Out</span>
+                    </div>
+                </div>
+            </div>
+            <!--third card--> 
+            <div class="col-lg-4 col-md-6"> 
+                <div class="arrival-card">
+
+                    <div class="arrival-img-wrapper">
+                        <img src="images/Images (2).png" alt="3">
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-start mb-1">
+
+                        <div>
+                            <h5 class="item-title">Full Sweater</h5>
+                            <div class="item-brand">Al Karam</div>
+                        </div>
+
+                        <div class="stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="reviews-text  mb-3">
+                        (4.1k) Customer Reviews
+                    </div>            
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="item-price">$95.50</span>
+                            <span class="stock-tag">Almost Sold Out</span>
+                        </div>
+                    </div>
+                </div>
+                <!--fourth card--> 
+                <div class="col-lg-4 col-md-6"> 
+                <div class="arrival-card">
+
+                    <div class="arrival-img-wrapper">
+                        <img src="images/Images (3).png" alt="4">
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-start mb-1">
+
+                        <div>
+                            <h5 class="item-title">White Dress</h5>
+                            <div class="item-brand">Al Karam</div>
+                        </div>
+
+                        <div class="stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="reviews-text  mb-3">
+                        (4.1k) Customer Reviews
+                    </div>            
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="item-price">$95.50</span>
+                            <span class="stock-tag">Almost Sold Out</span>
+                        </div>
+                    </div>
+                </div>
+                <!--fifth card-->
+                <div class="col-lg-4 col-md-6"> 
+                <div class="arrival-card">
+
+                    <div class="arrival-img-wrapper">
+                        <img src="images/Images (4).png" alt="5">
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-start mb-1">
+
+                        <div>
+                            <h5 class="item-title">Colorful Dress</h5>
+                            <div class="item-brand">Al Karam</div>
+                        </div>
+
+                        <div class="stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="reviews-text  mb-3">
+                        (4.1k) Customer Reviews
+                    </div>            
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="item-price">$95.50</span>
+                            <span class="stock-tag">Almost Sold Out</span>
+                        </div>
+                    </div>
+                </div>
+                <!--sixth card-->
+                <div class="col-lg-4 col-md-6"> 
+                <div class="arrival-card">
+
+                    <div class="arrival-img-wrapper">
+                        <img src="images/Images (5).png" alt="6">
+                    </div>
+
+                    <div class="d-flex justify-content-between align-items-start mb-1">
+
+                        <div>
+                            <h5 class="item-title">White Shirt</h5>
+                            <div class="item-brand">Al Karam</div>
+                        </div>
+
+                        <div class="stars">
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                            <i class="bi bi-star-fill"></i>
+                        </div>
+                    </div>
+                    
+                    <div class="reviews-text  mb-3">
+                        (4.1k) Customer Reviews
+                    </div>            
+                        <div class="d-flex justify-content-between align-items-center">
+                            <span class="item-price">$95.50</span>
+                            <span class="stock-tag">Almost Sold Out</span>
+                        </div>
+                    </div>
+                </div>
+            </div>   
+
+            <div class="text-center mt-5">
+                <a href="#" class="btn btn-black px-5 py-2 fw-medium">View More</a>
+            </div>
+        </div>
+    </div>  
+</section>
+
+<!--%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%-->
+<!--Peaky Blinders section 6-->
+<section class="banner-section overflow-hidden my-5">
+    <div class="row g-0 align-items-stretch">
+    
+        <!--الجزء الشمال -->
+        <div class="col-lg-6 text-center "> 
+            <!--البوكس اللي هيمسك الصوره-->
+            <div class="position-relative">
+
+                <img src="images/hero.png"  alt=""  class=" h-100 w-100" 
+                style="background-color: #F8F8F8; object-fit: contain; object-position: center;">
+                
+
+                <!-- الاول -->
+                <div class="pointer-item" style="top: 4%; left: 48%;"> <!--عشان احكرهم مع بعض-->
+                    <img src="images/نقطههه.png" class="pointer-dot" alt="">
+                    <img src="images/خطط.png" class="pointer-line" alt="">
+                    <div class="pointer-box">Flat Cap</div>
+                </div>
+
+                <!--التاني-->
+                <div class="pointer-item" style="top: 22%; left: 12%;">
+                    <div class="pointer-box">Suspender</div>
+                        <img src="images/معكوس.png" class="pointer-line flip-line" alt="">
+                        <img src="images/نقطههه.png" class="pointer-dot" alt="">
+                </div>
+
+                <!--التالت-->
+                <div class="pointer-item" style="top: 35%; left: 41%;">
+                    <img src="images/نقطههه.png" class="pointer-dot" alt="">
+                    <img src="images/خطط.png" class="pointer-line" alt="">
+                    <div class="pointer-box">Hugo Boss</div>
+                </div>
+
+                <!--الرابع--> 
+                <div class="pointer-item" style="top: 85%; left: 42%;">
+                    <img src="images/نقطههه.png" class="pointer-dot" alt="">
+                    <img src="images/خطط.png" class="pointer-line" alt="">
+                    <div class="pointer-box">Santoni</div>
+                </div> 
+                
+                <!--الخامس-->
+                <div class="pointer-item" style="top: 48%; left: 7%;">
+                    <div class="pointer-box">Hugo Boss</div>
+                        <img src="images/معكوس.png" class="pointer-line flip-line" alt="">
+                        <img src="images/نقطههه.png" class="pointer-dot" alt="">
+                </div>
+            </div>
+        </div>
+    
+        <!-- الجزء اليمين-->
+        <div class="col skew-bg ">
+            <!-- ديف مربع الكلام -->
+            <div class="right-content-card  py-5 ">
+                <span class="d-block mt-0" style="color: #767676;">Women Collection</span>
+                <h2 class="display-5 mb-4" style="font-family:'Volkhov'; font-size: 46px;color: #484848;">Peaky Blinders</h2>
+        
+                <div class="mb-3">
+                    <span class="text-decoration-underline" style="font-size: 16px;color: #000000;">DESCRIPTION</span>
+                    <p class="mt-3" style= "color: #767676;">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque duis ultrices sollicitudin aliquam sem. Scelerisque duis ultrices sollicitudin. Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque duis.                    </p>
+                </div>
+
+                <div class="d-flex align-items-center gap-2 mb-4">
+                    <span style="font-size: 16px;color: #767676;">Size:</span>
+                    <button class="btn btn-dark px-3 py-1">M</button>
+                </div>
+
+                <h3>$100.00</h3>
+
+                <button class="btn btn-dark px-5 py-2 mt-4">Buy Now</button>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!--الجزء الاخير-->
+<div class="features-section bg-white py-4">
+    <div class="container">
+        <div class="row g-4 justify-content-center align-items-center">
+            
+            <div class="col-6 col-md-3">
+                <div class="d-flex align-items-center justify-content-center gap-3">
+                    <i class="bi bi-award" style="font-size: 45px;"></i>
+                    <div>
+                        <h6 style="color: #484848; font-size: 20px;">High Quality</h6>
+                        <p style="color: #484848; font-size: 16px;">crafted from top materials</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="d-flex align-items-center justify-content-center gap-3">
+                    <i class="bi bi-patch-check" style="font-size: 40px;"></i>
+                    <div>
+                        <h6 style="color: #484848; font-size: 20px;">Warranty Protection</h6>
+                        <p style="color: #484848; font-size: 16px;">Over 2 years</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="d-flex align-items-center justify-content-center gap-3">
+                    <i class="bi bi-box" style="font-size: 40px;"></i>
+                    <div>
+                        <h6 style="color: #484848; font-size: 20px;">Free Shipping</h6>
+                        <p style="color: #484848; font-size: 16px;">Order over 150 $</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="col-6 col-md-3">
+                <div class="d-flex align-items-center justify-content-center gap-3">
+                    <i class="bi bi-telephone" style="font-size: 40px;"></i>
+                    <div>
+                        <h6 style="color: #484848; font-size: 20px;">24 / 7 Support</h6>
+                        <p style="color: #484848; font-size: 16px;">Dedicated support</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<!--%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%-->
+<!-- Follow Us On Instagram Section 7-->
+ <section class="py-5 bg-white">
+    <div class="container text-center mb-5">
+        <h2 style="color: #484848; font-family: Volkhov ,serif; font-size: 46px;">Follow Us On Instagram</h2>
+        <p class="text-muted small mx-auto" style="max-width: 520px; line-height: 26px;">
+        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque duis ultrices sollicitudin aliquam sem. Scelerisque duis ultrices sollicitudin         </p>
+    </div>
+
+    <div class="container-fluid p-0">
+        <div class="insta-grid">
+            <div class="insta-col">
+                <img src="images/الرابع (1).png" alt="1" class="insta-h-short">
+            </div>
+            <div class="insta-col">
+                <img src="images/الرابع (2).png" alt="2" class="insta-h-tall">
+            </div>
+            <div class="insta-col">
+                <img src="images/الرابع (3).png" alt="3" class="insta-h-short">
+            </div>
+            <div class="insta-col">
+                <img src="images/الخامسس (1).png" alt=" 4" class="insta-h-tall">
+            </div>
+            <div class="insta-col">
+                <img src="images/الخامسس (2).png" alt="5" class="insta-h-short">
+            </div>
+            <div class="insta-col">
+                <img src="images/الخامسس (3).png" alt=" 6" class="insta-h-tall">
+            </div>
+            <div class="insta-col">
+                <img src="images/الخامسس (4).png" alt="7" class="insta-h-short">
+            </div>
+        </div>
+    </div>
+</section>
+<!--%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%-->
+<!--This Is What Our Customers Say section 8-->
+<section class="testimonial-section py-5">
+    <div class="container">
+        
+        <div class="text-center mb-5">
+            <h2 class="section-title"
+            style="font-family: 'Volkhov'; font-size: 46px;color:#484848;">This Is What Our Customers Say</h2>
+            <p class="text-muted ">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque duis</p>
+        </div>
+
+        <!---->
+        <div id="carouselExample" class="testimonial-slider carousel slide p-4">
+            <!--للكروت كلها-->
+            <div class="carousel-inner position-relative">
+            
+                <!-- الكارت الأول -->
+                <div class="carousel-item active">
+                    <div class="row  align-items-center  g-4">
+                        <!-- الصورة-->
+                        <div class="col-md-6  text-center   image-section">
+                            <img src="images/اشخاص كروت (1).png" class="testimonial-img img-fluid" alt="">
+                            <!--fluid عشان اخلي الصورة ريسبونسيف-->
+                        </div>
+                        <!-- الكلام -->
+                        <div class="col-md-6  testimonial-content px-3">
+                            <p class="quote-text">
+                            "You won't regret it. I would like to personally thank you for your outstanding product. Absolutely wonderful!"                       
+                            </p>
+              
+                            <!-- النجوم -->
+                            <div class="stars my-3">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+              
+                            <hr class="my-3 text-secondary">
+              
+                            <h3 class="author-name mb-1">James K.</h3>
+                            <p class="author-title text-muted mb-0">Traveler</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- الكارت الثاني -->
+                <div class="carousel-item">
+                    <div class="row align-items-center g-4">
+                        <!-- الصورة-->
+                        <div class="col-md-5 text-center image-section">
+                            <img src="images/اشخاص كروت (2).png" class="testimonial-img img-fluid" alt="User">
+                        </div>
+                        <!-- الكلام -->
+                        <div class="col-md-6  testimonial-content px-3">
+                            <p class="quote-text">
+                            "Lorem ipsum dolor sit amet consectetur adipisicing elit. Sapiente eligendi, ipsa dolor voluptates illum explicabo nobis sed? Quod assumenda officia adipisci repudiandae laborum non placeat molestias, voluptas amet. Neque, eius?                   </p>
+                            <!-- النجوم -->
+                            <div class="stars my-3">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+
+                            <hr class="my-3 text-secondary">
+                            <h3 class="author-name mb-1">John W.</h3>
+                            <p class="author-title text-muted mb-0">Customer</p>
+                        </div>
+                    </div>
+                </div>
+                <!--الكارت التالت-->
+                <div class="carousel-item ">
+                    <div class="row  align-items-center  g-4">
+                        <!-- الصورة-->
+                        <div class="col-md-6  text-center image-section">
+                            <img src="images/اشخاص كروت (1).png" class="testimonial-img img-fluid" alt="">
+                            <!--fluid عشان اخلي الصورة ريسبونسيف-->
+                        </div>
+                        <!-- الكلام -->
+                        <div class="col-md-6  testimonial-content px-3">
+                            <p class="quote-text">
+                            "You won't regret it. I would like to personally thank you for your outstanding product. Absolutely wonderful!"
+                            </p>
+              
+                            <!-- النجوم -->
+                            <div class="stars my-3">
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                                <i class="bi bi-star-fill"></i>
+                            </div>
+              
+                            <hr class="my-3 text-secondary">
+              
+                            <h3 class="author-name mb-1">James K.</h3>
+                            <p class="author-title text-muted mb-0">Traveler</p>
+                        </div>
+                    </div>
+                </div>
+            </div>    
+            <!--الازرار-->
+            <div class="d-flex justify-content-center gap-3 mt-4">
+                <button class="custom-control-btn" type="button" data-bs-target="#carouselExample" data-bs-slide="prev">
+                    <i class="bi bi-arrow-left"></i>
+                    <span class="visually-hidden">Previous</span>
+                </button>
+
+                <button class="custom-control-btn" type="button" data-bs-target="#carouselExample" data-bs-slide="next">
+                    <i class="bi bi-arrow-right"></i>
+                    <span class="visually-hidden">Next</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</section>    
+
+<!--%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%-->
+<!--Newsletter Integrated Section 9-->
+
+<section class="newsletter-integrated-section py-5">
+    <div class="container-fluid px-lg-5">
+    
+        <div class="row align-items-center g-0">
+      
+            <!-- صورة الرجل -->
+            <div class="col-lg-3 d-none d-lg-block text-start">
+                <div class="model-side-wrapper left-side">
+                    <img src="images/image 2.png" alt="" class="model-side-img">
+                </div>
+            </div>
+
+            <!--الكلام-->
+            <div class="col-lg-6 col-md-12 text-center">
+                <div class="newsletter-form-container px-md-5 px-3 py-4 position-relative z-2">
+          
+                    <h2 class="integrated-title mb-3">Subscribe To Our Newsletter</h2>
+                    <p class="integrated-desc mb-4 mx-auto">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Scelerisque duis ultrices sollicitudin aliquam sem. Scelerisque duis ultrices sollicitudin
+                    </p>
+
+                    <form class="integrated-form">
+                        <div class="mb-3 ">
+                            <input type="email" class="form-control  integrated-input " placeholder="michael@ymail.com" >
+                        </div>
+                        <button type="submit" class="btn btn-black">Subscribe Now</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- صورة المرأة -->
+            <div class="col-lg-3 d-none d-lg-block text-end">
+                <div class="model-side-wrapper right-side">
+                    <img src="images/image 3.png" alt="" class="model-side-img">
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+<!--%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%-->
+<!--Footrer section 10-->
+<footer class="border-top py-4 bg-white">
+    <div class="container">
+        
+        <div class="row align-items-center gy-3">
+            
+            <div class="col-md-4 text-center text-md-start">
+                <a href="#" class="navbar-brand  tracking-wide"
+                style="font-family: 'Volkhov',serif; font-size: 32px; color: #484848;">
+                FASCO
+                </a>
+            </div>
+
+            <!-- Links -->
+            <div class="col-md-8">
+                <ul class="nav justify-content-center justify-content-md-end gap-2 gap-md-4">
+                    <li class="nav-item">
+                        <a href="#" class="nav-link  px-0">Support Center</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link  px-0">Invoicing</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link  px-0">Contract</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link  px-0">Careers</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link  px-0">Blog</a>
+                    </li>
+                    <li class="nav-item">
+                        <a href="#" class="nav-link  px-0 ">FAQ,s</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</footer>
+
+<!--%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%-->
+<script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+      integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+      crossorigin="anonymous"
+    ></script>
+  </body>
+</html>
